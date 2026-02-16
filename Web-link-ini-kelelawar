@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Link Resmi & Informasi</title>
+  <meta name="description" content="Halaman resmi berisi informasi dan link utama.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <h1>Selamat Datang</h1>
+
+  <p>
+    Ini adalah halaman resmi yang berisi informasi dan akses ke situs utama.
+  </p>
+
+  <p>
+    Silakan kunjungi link berikut:
+  </p>
+
+  <p>
+    👉 <a href="https://t7epydd7v7j2e.ok.kimi.link" target="_blank">
+    Kunjungi Situs Utama
+    </a>
+  </p>
+
+  <p>
+    Pastikan Anda mengakses melalui link resmi ini untuk keamanan dan keaslian.
+  </p>
+</body>
+</html>
